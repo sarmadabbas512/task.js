@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+
+    <title>Registration-form</title>
+  </head>
+  <body>
+    <div class="form-container">
+      <form id="myForm">
+        <input type="text" id="firstName" placeholder="First Name" />
+        <p id="firstError" style="color: red; display: none">
+          First Name cannot exceed 15 characters.
+        </p>
+
+        <input type="text" id="lastName" placeholder="Last Name" />
+        <p id="lastError" style="color: red; display: none">
+          Last Name cannot exceed 15 characters.
+        </p>
+
+        <input type="tel" id="phone" placeholder="Phone Number" />
+        <p id="phoneError" style="color: red; display: none"></p>
+
+        <input type="email" id="email" placeholder="Email" />
+        <p id="emailError" style="color: red; display: none"></p>
+
+        <input type="password" id="password" placeholder=" Enter Password" />
+        <p id="passError" style="color: red; display: none"></p>
+
+        <input
+          type="password"
+          id="confirmPassword"
+          placeholder="Confirm Password"
+        />
+        <p id="confirmError" style="color: red; display: none"></p>
+
+        <button type="submit">REGISTER</button>
+      </form>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
